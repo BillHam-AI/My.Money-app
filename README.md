@@ -9,4 +9,4 @@ Java, tampilan Android bawaan, dan SQLite.
     sudo apt install aapt apksigner zipalign dalvik-exchange android-sdk-platform-23
     KS_PASS='kata-sandi-kamu' sh build.sh
 
-`build.sh` membuat `mymoney.keystore` jika belum ada. Jangan commit file itu.
+
